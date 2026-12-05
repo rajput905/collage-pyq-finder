@@ -1,0 +1,27 @@
+{
+  "name": "pyq-heatmap-client",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "React front-end for College PYQ Topic Heatmap and Study Planner",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2",
+    "chart.js": "^4.6.2",
+    "react": "^19.3.1",
+    "react-bootstrap": "^2.10.10",
+    "react-chartjs-2": "^6.0.0",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
+  }
+}

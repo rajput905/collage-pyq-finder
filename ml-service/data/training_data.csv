@@ -1,0 +1,159 @@
+subject,text,topic
+OS,Define operating system. List its main functions.,OS Basics & System Calls
+OS,What are system calls? Explain the different categories of system calls with examples.,OS Basics & System Calls
+OS,"Explain the different types of operating systems: batch, multiprogramming, time-sharing, real-time and distributed.",OS Basics & System Calls
+OS,Differentiate between multiprogramming and multitasking operating systems.,OS Basics & System Calls
+OS,Explain the layered and microkernel structures of an operating system with neat diagrams.,OS Basics & System Calls
+OS,What is a system call? Give two examples.,OS Basics & System Calls
+OS,What is a kernel? Differentiate between a monolithic kernel and a microkernel.,OS Basics & System Calls
+OS,Explain dual mode operation (user mode and kernel mode) in an operating system.,OS Basics & System Calls
+OS,What is bootstrapping? Explain the booting process of a computer.,OS Basics & System Calls
+OS,Describe the services provided by an operating system to users and programs.,OS Basics & System Calls
+OS,What is spooling?,OS Basics & System Calls
+OS,Explain the structure of an operating system.,OS Basics & System Calls
+OS,What is a real-time operating system? Give examples.,OS Basics & System Calls
+OS,Explain the objectives of an operating system.,OS Basics & System Calls
+OS,What is a distributed operating system?,OS Basics & System Calls
+OS,"Explain the open(), read(), write() and close() system calls.",OS Basics & System Calls
+OS,Draw and explain the process state transition diagram.,Processes & Threads
+OS,What is a Process Control Block (PCB)? Explain its contents.,Processes & Threads
+OS,What is a process? How is it different from a program?,Processes & Threads
+OS,What is context switching? Why is it considered an overhead?,Processes & Threads
+OS,Differentiate between a process and a thread. Explain user-level and kernel-level threads.,Processes & Threads
+OS,"Explain multithreading models: many-to-one, one-to-one and many-to-many.",Processes & Threads
+OS,Explain the fork() system call with an example program.,Processes & Threads
+OS,What is a zombie process and an orphan process?,Processes & Threads
+OS,"Explain long-term, short-term and medium-term schedulers.",Processes & Threads
+OS,Explain inter-process communication using shared memory and message passing.,Processes & Threads
+OS,Explain the benefits of multithreading.,Processes & Threads
+OS,What is a thread? Explain thread libraries.,Processes & Threads
+OS,Explain process creation and termination.,Processes & Threads
+OS,Explain the different states of a process.,Processes & Threads
+OS,What is a cooperating process?,Processes & Threads
+OS,"Consider the given processes with arrival time and burst time. Draw Gantt charts and calculate the average waiting time and turnaround time using FCFS, SJF and Round Robin (time quantum = 2 ms).",CPU Scheduling
+OS,Explain the Round Robin scheduling algorithm. How does the size of the time quantum affect its performance?,CPU Scheduling
+OS,Differentiate between preemptive and non-preemptive scheduling with examples.,CPU Scheduling
+OS,What is the convoy effect in FCFS scheduling?,CPU Scheduling
+OS,List and explain the CPU scheduling criteria.,CPU Scheduling
+OS,Explain priority scheduling. What is starvation and how does aging solve it?,CPU Scheduling
+OS,Explain multilevel queue and multilevel feedback queue scheduling.,CPU Scheduling
+OS,Explain Shortest Remaining Time First (SRTF) scheduling with an example.,CPU Scheduling
+OS,"Define turnaround time, waiting time and response time.",CPU Scheduling
+OS,Calculate the average waiting time for the given processes using preemptive priority scheduling and draw the Gantt chart.,CPU Scheduling
+OS,What is a dispatcher? What is dispatch latency?,CPU Scheduling
+OS,Find the average turnaround time using SJF scheduling for the given burst times.,CPU Scheduling
+OS,Explain the FCFS scheduling algorithm with a Gantt chart.,CPU Scheduling
+OS,Compare SJF and Round Robin scheduling.,CPU Scheduling
+OS,What is CPU utilization and throughput?,CPU Scheduling
+OS,Explain the shortest job first scheduling algorithm.,CPU Scheduling
+OS,What is the critical section problem? State the requirements a solution must satisfy.,Process Synchronization
+OS,What is a semaphore? Explain counting and binary semaphores with the wait() and signal() operations.,Process Synchronization
+OS,Explain the producer-consumer (bounded buffer) problem and its solution using semaphores.,Process Synchronization
+OS,Explain Peterson's solution for the critical section problem.,Process Synchronization
+OS,Explain the dining philosophers problem and give a solution using semaphores.,Process Synchronization
+OS,Explain the readers-writers problem with a semaphore based solution.,Process Synchronization
+OS,What is a race condition? Give an example.,Process Synchronization
+OS,What is a monitor? How is it different from a semaphore?,Process Synchronization
+OS,What is busy waiting? What is a spinlock?,Process Synchronization
+OS,Explain hardware solutions to synchronization: test-and-set and swap instructions.,Process Synchronization
+OS,"Explain mutual exclusion, progress and bounded waiting.",Process Synchronization
+OS,Solve the bounded buffer problem using monitors.,Process Synchronization
+OS,Explain the sleeping barber problem.,Process Synchronization
+OS,What are mutex locks?,Process Synchronization
+OS,Explain the classical problems of synchronization.,Process Synchronization
+OS,State and explain the four necessary conditions for a deadlock.,Deadlock Basics & Prevention
+OS,What is a deadlock?,Deadlock Basics & Prevention
+OS,Explain deadlock prevention techniques by denying each of the necessary conditions.,Deadlock Basics & Prevention
+OS,What is a resource allocation graph? How is it used to identify a deadlock?,Deadlock Basics & Prevention
+OS,Differentiate between deadlock and starvation.,Deadlock Basics & Prevention
+OS,Draw a resource allocation graph with a cycle that does not lead to a deadlock and explain.,Deadlock Basics & Prevention
+OS,Explain the methods for handling deadlocks.,Deadlock Basics & Prevention
+OS,How can circular wait be prevented? Explain resource ordering.,Deadlock Basics & Prevention
+OS,What is a livelock?,Deadlock Basics & Prevention
+OS,"Explain mutual exclusion, hold and wait, no preemption and circular wait.",Deadlock Basics & Prevention
+OS,How can hold and wait be prevented?,Deadlock Basics & Prevention
+OS,Explain the deadlock characterization.,Deadlock Basics & Prevention
+OS,What is a resource allocation graph?,Deadlock Basics & Prevention
+OS,Explain Banker's algorithm for deadlock avoidance with an example.,Deadlock Avoidance & Detection
+OS,"Consider a system with 5 processes and 3 resource types with the given Allocation, Max and Available matrices. Using Banker's algorithm, find whether the system is in a safe state and give the safe sequence.",Deadlock Avoidance & Detection
+OS,What is a safe state and an unsafe state? Show that an unsafe state may not always lead to deadlock.,Deadlock Avoidance & Detection
+OS,Explain the deadlock detection algorithm for multiple instances of each resource type.,Deadlock Avoidance & Detection
+OS,Explain the methods of recovery from deadlock: process termination and resource preemption.,Deadlock Avoidance & Detection
+OS,"For the given snapshot, can a request of (1, 0, 2) by process P1 be granted immediately? Use the resource-request algorithm.",Deadlock Avoidance & Detection
+OS,Explain the resource-request algorithm used in Banker's algorithm.,Deadlock Avoidance & Detection
+OS,What is a wait-for graph?,Deadlock Avoidance & Detection
+OS,Differentiate between deadlock prevention and deadlock avoidance.,Deadlock Avoidance & Detection
+OS,Apply the Banker's algorithm to find a safe sequence for the given matrices.,Deadlock Avoidance & Detection
+OS,Explain the safety algorithm.,Deadlock Avoidance & Detection
+OS,Explain deadlock recovery methods.,Deadlock Avoidance & Detection
+OS,How is a deadlock detected using a wait-for graph?,Deadlock Avoidance & Detection
+OS,Explain the need matrix in Banker's algorithm.,Deadlock Avoidance & Detection
+OS,Explain paging with a neat diagram. How is a logical address translated to a physical address?,Memory Allocation & Paging
+OS,Differentiate between internal and external fragmentation.,Memory Allocation & Paging
+OS,What is a Translation Lookaside Buffer (TLB)? Calculate the effective memory access time for a TLB hit ratio of 80%.,Memory Allocation & Paging
+OS,Explain segmentation with a neat diagram. How is it different from paging?,Memory Allocation & Paging
+OS,"Explain first fit, best fit and worst fit memory allocation strategies with an example.",Memory Allocation & Paging
+OS,What is compaction?,Memory Allocation & Paging
+OS,"Explain the structure of the page table: hierarchical, hashed and inverted page tables.",Memory Allocation & Paging
+OS,Differentiate between logical address and physical address.,Memory Allocation & Paging
+OS,What is swapping? Explain with a diagram.,Memory Allocation & Paging
+OS,Explain contiguous memory allocation with fixed and variable partitions.,Memory Allocation & Paging
+OS,Explain the paging hardware with a TLB.,Memory Allocation & Paging
+OS,What is fragmentation? How can it be reduced?,Memory Allocation & Paging
+OS,Explain segmentation hardware.,Memory Allocation & Paging
+OS,Explain the buddy system of memory allocation.,Memory Allocation & Paging
+OS,What is the use of a page table?,Memory Allocation & Paging
+OS,"Consider the reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 with 3 frames. Find the number of page faults using FIFO, LRU and Optimal page replacement.",Virtual Memory & Page Replacement
+OS,What is thrashing? What causes it and how can it be prevented?,Virtual Memory & Page Replacement
+OS,What is Belady's anomaly? Explain with an example.,Virtual Memory & Page Replacement
+OS,Explain demand paging. What happens when a page fault occurs?,Virtual Memory & Page Replacement
+OS,What is virtual memory?,Virtual Memory & Page Replacement
+OS,Explain the working set model.,Virtual Memory & Page Replacement
+OS,"Compare FIFO, LRU and Optimal page replacement algorithms.",Virtual Memory & Page Replacement
+OS,Explain copy-on-write and its advantage.,Virtual Memory & Page Replacement
+OS,What is a page fault?,Virtual Memory & Page Replacement
+OS,Explain the LRU approximation (second chance / clock) page replacement algorithm.,Virtual Memory & Page Replacement
+OS,Calculate the page faults using the LRU page replacement algorithm.,Virtual Memory & Page Replacement
+OS,Explain the optimal page replacement algorithm.,Virtual Memory & Page Replacement
+OS,Explain frame allocation algorithms.,Virtual Memory & Page Replacement
+OS,What is a page replacement algorithm? Why is it needed?,Virtual Memory & Page Replacement
+OS,Explain the FIFO page replacement algorithm.,Virtual Memory & Page Replacement
+OS,"A disk has 200 cylinders (0-199). The head is at cylinder 53 and the request queue is 98, 183, 37, 122, 14, 124, 65, 67. Calculate the total head movement using FCFS, SSTF, SCAN and C-SCAN.",Disk Scheduling
+OS,Explain SCAN and C-SCAN disk scheduling algorithms. Which one gives a more uniform wait time?,Disk Scheduling
+OS,"Define seek time, rotational latency and transfer time.",Disk Scheduling
+OS,Differentiate between LOOK and C-LOOK disk scheduling.,Disk Scheduling
+OS,Explain the SSTF disk scheduling algorithm. Can it cause starvation?,Disk Scheduling
+OS,Explain the structure of a magnetic disk.,Disk Scheduling
+OS,"What is RAID? Explain RAID levels 0, 1 and 5.",Disk Scheduling
+OS,What is disk formatting?,Disk Scheduling
+OS,Calculate the total head movement using the SCAN algorithm.,Disk Scheduling
+OS,Explain the FCFS disk scheduling algorithm.,Disk Scheduling
+OS,Explain disk scheduling and its need.,Disk Scheduling
+OS,Explain the C-LOOK algorithm with an example.,Disk Scheduling
+OS,What is disk bandwidth?,Disk Scheduling
+OS,"Explain the file allocation methods: contiguous, linked and indexed allocation.",File Systems
+OS,"Explain the different directory structures: single-level, two-level, tree-structured and acyclic graph.",File Systems
+OS,Explain the methods of free-space management: bit vector and linked list.,File Systems
+OS,What are file attributes and file operations?,File Systems
+OS,"Explain the file access methods: sequential, direct and indexed.",File Systems
+OS,What is a File Control Block? Explain the layered structure of a file system.,File Systems
+OS,What is file mounting?,File Systems
+OS,Compare linked and indexed allocation. Explain the inode structure used in UNIX.,File Systems
+OS,Explain contiguous allocation of files.,File Systems
+OS,What is a directory? Explain its operations.,File Systems
+OS,Explain the file system implementation.,File Systems
+OS,Explain free space management using grouping and counting.,File Systems
+OS,What is a file? Explain the types of files.,File Systems
+OS,Explain the goals and principles of protection in an operating system.,I/O & Protection
+OS,What is an access matrix? Explain how it is implemented.,I/O & Protection
+OS,Explain DMA (Direct Memory Access) with a diagram.,I/O & Protection
+OS,Differentiate between polling and interrupts.,I/O & Protection
+OS,Explain buffering and caching in the I/O subsystem.,I/O & Protection
+OS,Explain the kernel I/O subsystem and its services.,I/O & Protection
+OS,What is a device driver?,I/O & Protection
+OS,"Explain common security threats: viruses, worms and trojan horses.",I/O & Protection
+OS,Explain the I/O hardware.,I/O & Protection
+OS,Explain the domain of protection.,I/O & Protection
+OS,What is an interrupt? How is it handled?,I/O & Protection
+OS,Explain revocation of access rights.,I/O & Protection
+OS,Explain the concept of program threats and system threats.,I/O & Protection

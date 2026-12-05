@@ -1,0 +1,27 @@
+{
+  "name": "college-pyq-topic-heatmap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "College PYQ Topic Heatmap and Study Planner: React + Express + MongoDB + FastAPI (ML topic tagging)",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "dev": "concurrently -n api,web,ml -c blue,magenta,green \"npm:dev:server\" \"npm:dev:client\" \"npm:dev:ml\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev:ml": "node scripts/run-ml.js",
+    "start": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "seed:reset": "npm --prefix server run seed:reset",
+    "test": "npm --prefix server test && node scripts/run-ml.js --test",
+    "test:server": "npm --prefix server test",
+    "test:ml": "node scripts/run-ml.js --test",
+    "train:ml": "node scripts/run-ml.js --train"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

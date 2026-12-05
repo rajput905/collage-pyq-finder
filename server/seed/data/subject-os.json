@@ -1,0 +1,64 @@
+{
+  "name": "Operating Systems",
+  "code": "OS",
+  "branch": "BTech CSE",
+  "semester": 4,
+  "description": "Sample subject with made-up PYQs for the demo. Replace with your real papers.",
+  "topics": [
+    {
+      "unit": 1,
+      "name": "OS Basics & System Calls",
+      "estimatedHours": 3
+    },
+    {
+      "unit": 1,
+      "name": "Processes & Threads",
+      "estimatedHours": 4
+    },
+    {
+      "unit": 2,
+      "name": "CPU Scheduling",
+      "estimatedHours": 6
+    },
+    {
+      "unit": 2,
+      "name": "Process Synchronization",
+      "estimatedHours": 6
+    },
+    {
+      "unit": 3,
+      "name": "Deadlock Basics & Prevention",
+      "estimatedHours": 3
+    },
+    {
+      "unit": 3,
+      "name": "Deadlock Avoidance & Detection",
+      "estimatedHours": 5
+    },
+    {
+      "unit": 4,
+      "name": "Memory Allocation & Paging",
+      "estimatedHours": 5
+    },
+    {
+      "unit": 4,
+      "name": "Virtual Memory & Page Replacement",
+      "estimatedHours": 5
+    },
+    {
+      "unit": 5,
+      "name": "Disk Scheduling",
+      "estimatedHours": 4
+    },
+    {
+      "unit": 5,
+      "name": "File Systems",
+      "estimatedHours": 4
+    },
+    {
+      "unit": 5,
+      "name": "I/O & Protection",
+      "estimatedHours": 3
+    }
+  ]
+}

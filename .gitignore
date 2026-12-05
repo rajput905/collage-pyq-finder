@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Builds
+client/dist/
+
+# Secrets: never commit real .env files (Atlas password, JWT secret)
+.env
+.env.*
+!.env.example
+
+# Python
+ml-service/.venv/
+ml-service/models/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Misc
+*.log
+coverage/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Hand-off archives
+*.zip

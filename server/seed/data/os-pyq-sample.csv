@@ -1,0 +1,97 @@
+question_text,exam_year,exam_type,marks,unit,topic,question_no
+What is the convoy effect in FCFS scheduling?,2022,Mid-Term 1,2,2,CPU Scheduling,Q1
+Draw and explain the process state transition diagram.,2022,Mid-Term 1,6,1,Processes & Threads,Q2
+Explain the Round Robin scheduling algorithm. How does the size of the time quantum affect its performance?,2022,Mid-Term 1,6,2,CPU Scheduling,Q3
+What is a semaphore? Explain counting and binary semaphores with the wait() and signal() operations.,2022,Mid-Term 1,6,2,Process Synchronization,Q4
+Explain the producer-consumer (bounded buffer) problem and its solution using semaphores.,2022,Mid-Term 1,6,2,Process Synchronization,Q5
+"Consider the given processes with arrival time and burst time. Draw Gantt charts and calculate the average waiting time and turnaround time using FCFS, SJF and Round Robin (time quantum = 2 ms).",2022,Mid-Term 1,6,2,CPU Scheduling,Q6
+Explain Banker's algorithm for deadlock avoidance with an example.,2022,Mid-Term 2,6,3,Deadlock Avoidance & Detection,Q1
+"Consider a system with 5 processes and 3 resource types with the given Allocation, Max and Available matrices. Using Banker's algorithm, find whether the system is in a safe state and give the safe sequence.",2022,Mid-Term 2,6,3,Deadlock Avoidance & Detection,Q2
+"For the given snapshot, can a request of (1, 0, 2) by process P1 be granted immediately? Use the resource-request algorithm.",2022,Mid-Term 2,6,3,Deadlock Avoidance & Detection,Q3
+What is a Translation Lookaside Buffer (TLB)? Calculate the effective memory access time for a TLB hit ratio of 80%.,2022,Mid-Term 2,4,4,Memory Allocation & Paging,Q4
+What is thrashing? What causes it and how can it be prevented?,2022,Mid-Term 2,4,4,Virtual Memory & Page Replacement,Q5
+Explain contiguous memory allocation with fixed and variable partitions.,2022,Mid-Term 2,6,4,Memory Allocation & Paging,Q6
+What is a process? How is it different from a program?,2022,End-Sem,2,1,Processes & Threads,Q1
+What is busy waiting? What is a spinlock?,2022,End-Sem,2,2,Process Synchronization,Q2
+Differentiate between multiprogramming and multitasking operating systems.,2022,End-Sem,5,1,OS Basics & System Calls,Q3
+What is the critical section problem? State the requirements a solution must satisfy.,2022,End-Sem,5,2,Process Synchronization,Q4
+Calculate the average waiting time for the given processes using preemptive priority scheduling and draw the Gantt chart.,2022,End-Sem,10,2,CPU Scheduling,Q5
+Differentiate between deadlock prevention and deadlock avoidance.,2022,End-Sem,5,3,Deadlock Avoidance & Detection,Q6
+What is a safe state and an unsafe state? Show that an unsafe state may not always lead to deadlock.,2022,End-Sem,5,3,Deadlock Avoidance & Detection,Q7
+Explain demand paging. What happens when a page fault occurs?,2022,End-Sem,10,4,Virtual Memory & Page Replacement,Q8
+What is a Translation Lookaside Buffer (TLB)? Calculate the effective memory access time for a TLB hit ratio of 80%.,2022,End-Sem,5,4,Memory Allocation & Paging,Q9
+"A disk has 200 cylinders (0-199). The head is at cylinder 53 and the request queue is 98, 183, 37, 122, 14, 124, 65, 67. Calculate the total head movement using FCFS, SSTF, SCAN and C-SCAN.",2022,End-Sem,10,5,Disk Scheduling,Q10
+"What is RAID? Explain RAID levels 0, 1 and 5.",2022,End-Sem,5,5,Disk Scheduling,Q11
+Explain the structure of a magnetic disk.,2022,End-Sem,5,5,Disk Scheduling,Q12
+Define operating system. List its main functions.,2023,Mid-Term 1,2,1,OS Basics & System Calls,Q1
+What are system calls? Explain the different categories of system calls with examples.,2023,Mid-Term 1,4,1,OS Basics & System Calls,Q2
+What is context switching? Why is it considered an overhead?,2023,Mid-Term 1,4,1,Processes & Threads,Q3
+Draw and explain the process state transition diagram.,2023,Mid-Term 1,6,1,Processes & Threads,Q4
+"Consider the given processes with arrival time and burst time. Draw Gantt charts and calculate the average waiting time and turnaround time using FCFS, SJF and Round Robin (time quantum = 2 ms).",2023,Mid-Term 1,6,2,CPU Scheduling,Q5
+List and explain the CPU scheduling criteria.,2023,Mid-Term 1,4,2,CPU Scheduling,Q6
+What is a deadlock?,2023,Mid-Term 2,2,3,Deadlock Basics & Prevention,Q1
+Explain the deadlock detection algorithm for multiple instances of each resource type.,2023,Mid-Term 2,6,3,Deadlock Avoidance & Detection,Q2
+Explain the resource-request algorithm used in Banker's algorithm.,2023,Mid-Term 2,4,3,Deadlock Avoidance & Detection,Q3
+Explain demand paging. What happens when a page fault occurs?,2023,Mid-Term 2,6,4,Virtual Memory & Page Replacement,Q4
+"Consider the reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 with 3 frames. Find the number of page faults using FIFO, LRU and Optimal page replacement.",2023,Mid-Term 2,6,4,Virtual Memory & Page Replacement,Q5
+Explain the working set model.,2023,Mid-Term 2,4,4,Virtual Memory & Page Replacement,Q6
+What is the convoy effect in FCFS scheduling?,2023,End-Sem,2,2,CPU Scheduling,Q1
+Explain the Round Robin scheduling algorithm. How does the size of the time quantum affect its performance?,2023,End-Sem,10,2,CPU Scheduling,Q2
+Explain Shortest Remaining Time First (SRTF) scheduling with an example.,2023,End-Sem,5,2,CPU Scheduling,Q3
+What is a monitor? How is it different from a semaphore?,2023,End-Sem,5,2,Process Synchronization,Q4
+Explain Banker's algorithm for deadlock avoidance with an example.,2023,End-Sem,10,3,Deadlock Avoidance & Detection,Q5
+Explain deadlock prevention techniques by denying each of the necessary conditions.,2023,End-Sem,10,3,Deadlock Basics & Prevention,Q6
+"Explain the structure of the page table: hierarchical, hashed and inverted page tables.",2023,End-Sem,5,4,Memory Allocation & Paging,Q7
+Explain demand paging. What happens when a page fault occurs?,2023,End-Sem,10,4,Virtual Memory & Page Replacement,Q8
+Explain the LRU approximation (second chance / clock) page replacement algorithm.,2023,End-Sem,5,4,Virtual Memory & Page Replacement,Q9
+Explain the SSTF disk scheduling algorithm. Can it cause starvation?,2023,End-Sem,10,5,Disk Scheduling,Q10
+"A disk has 200 cylinders (0-199). The head is at cylinder 53 and the request queue is 98, 183, 37, 122, 14, 124, 65, 67. Calculate the total head movement using FCFS, SSTF, SCAN and C-SCAN.",2023,End-Sem,10,5,Disk Scheduling,Q11
+"Explain the different directory structures: single-level, two-level, tree-structured and acyclic graph.",2023,End-Sem,5,5,File Systems,Q12
+What is a process? How is it different from a program?,2024,Mid-Term 1,2,1,Processes & Threads,Q1
+What is the convoy effect in FCFS scheduling?,2024,Mid-Term 1,2,2,CPU Scheduling,Q2
+Describe the services provided by an operating system to users and programs.,2024,Mid-Term 1,4,1,OS Basics & System Calls,Q3
+Explain hardware solutions to synchronization: test-and-set and swap instructions.,2024,Mid-Term 1,4,2,Process Synchronization,Q4
+What is the critical section problem? State the requirements a solution must satisfy.,2024,Mid-Term 1,4,2,Process Synchronization,Q5
+"Consider the given processes with arrival time and burst time. Draw Gantt charts and calculate the average waiting time and turnaround time using FCFS, SJF and Round Robin (time quantum = 2 ms).",2024,Mid-Term 1,6,2,CPU Scheduling,Q6
+What is a wait-for graph?,2024,Mid-Term 2,2,3,Deadlock Avoidance & Detection,Q1
+Explain Banker's algorithm for deadlock avoidance with an example.,2024,Mid-Term 2,6,3,Deadlock Avoidance & Detection,Q2
+What is a Translation Lookaside Buffer (TLB)? Calculate the effective memory access time for a TLB hit ratio of 80%.,2024,Mid-Term 2,4,4,Memory Allocation & Paging,Q3
+What is Belady's anomaly? Explain with an example.,2024,Mid-Term 2,4,4,Virtual Memory & Page Replacement,Q4
+What is thrashing? What causes it and how can it be prevented?,2024,Mid-Term 2,4,4,Virtual Memory & Page Replacement,Q5
+"Consider the reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 with 3 frames. Find the number of page faults using FIFO, LRU and Optimal page replacement.",2024,Mid-Term 2,6,4,Virtual Memory & Page Replacement,Q6
+What is the convoy effect in FCFS scheduling?,2024,End-Sem,2,2,CPU Scheduling,Q1
+"Define turnaround time, waiting time and response time.",2024,End-Sem,2,2,CPU Scheduling,Q2
+What is a device driver?,2024,End-Sem,2,5,I/O & Protection,Q3
+"Explain long-term, short-term and medium-term schedulers.",2024,End-Sem,5,1,Processes & Threads,Q4
+Differentiate between multiprogramming and multitasking operating systems.,2024,End-Sem,5,1,OS Basics & System Calls,Q5
+Explain Peterson's solution for the critical section problem.,2024,End-Sem,10,2,Process Synchronization,Q6
+Explain Banker's algorithm for deadlock avoidance with an example.,2024,End-Sem,10,3,Deadlock Avoidance & Detection,Q7
+"Compare FIFO, LRU and Optimal page replacement algorithms.",2024,End-Sem,10,4,Virtual Memory & Page Replacement,Q8
+Differentiate between internal and external fragmentation.,2024,End-Sem,5,4,Memory Allocation & Paging,Q9
+Differentiate between LOOK and C-LOOK disk scheduling.,2024,End-Sem,5,5,Disk Scheduling,Q10
+"Explain the different directory structures: single-level, two-level, tree-structured and acyclic graph.",2024,End-Sem,5,5,File Systems,Q11
+"A disk has 200 cylinders (0-199). The head is at cylinder 53 and the request queue is 98, 183, 37, 122, 14, 124, 65, 67. Calculate the total head movement using FCFS, SSTF, SCAN and C-SCAN.",2024,End-Sem,10,5,Disk Scheduling,Q12
+What is a process? How is it different from a program?,2025,Mid-Term 1,2,1,Processes & Threads,Q1
+What is the convoy effect in FCFS scheduling?,2025,Mid-Term 1,2,2,CPU Scheduling,Q2
+Explain dual mode operation (user mode and kernel mode) in an operating system.,2025,Mid-Term 1,4,1,OS Basics & System Calls,Q3
+What are system calls? Explain the different categories of system calls with examples.,2025,Mid-Term 1,4,1,OS Basics & System Calls,Q4
+What is the critical section problem? State the requirements a solution must satisfy.,2025,Mid-Term 1,4,2,Process Synchronization,Q5
+"Consider the given processes with arrival time and burst time. Draw Gantt charts and calculate the average waiting time and turnaround time using FCFS, SJF and Round Robin (time quantum = 2 ms).",2025,Mid-Term 1,6,2,CPU Scheduling,Q6
+What is a wait-for graph?,2025,Mid-Term 2,2,3,Deadlock Avoidance & Detection,Q1
+What is a page fault?,2025,Mid-Term 2,2,4,Virtual Memory & Page Replacement,Q2
+What is a resource allocation graph? How is it used to identify a deadlock?,2025,Mid-Term 2,4,3,Deadlock Basics & Prevention,Q3
+Explain Banker's algorithm for deadlock avoidance with an example.,2025,Mid-Term 2,6,3,Deadlock Avoidance & Detection,Q4
+Explain the methods of recovery from deadlock: process termination and resource preemption.,2025,Mid-Term 2,4,3,Deadlock Avoidance & Detection,Q5
+Explain demand paging. What happens when a page fault occurs?,2025,Mid-Term 2,6,4,Virtual Memory & Page Replacement,Q6
+"Define seek time, rotational latency and transfer time.",2025,End-Sem,2,5,Disk Scheduling,Q1
+Differentiate between a process and a thread. Explain user-level and kernel-level threads.,2025,End-Sem,10,1,Processes & Threads,Q2
+Describe the services provided by an operating system to users and programs.,2025,End-Sem,5,1,OS Basics & System Calls,Q3
+List and explain the CPU scheduling criteria.,2025,End-Sem,5,2,CPU Scheduling,Q4
+Calculate the average waiting time for the given processes using preemptive priority scheduling and draw the Gantt chart.,2025,End-Sem,10,2,CPU Scheduling,Q5
+Explain Banker's algorithm for deadlock avoidance with an example.,2025,End-Sem,10,3,Deadlock Avoidance & Detection,Q6
+"Consider a system with 5 processes and 3 resource types with the given Allocation, Max and Available matrices. Using Banker's algorithm, find whether the system is in a safe state and give the safe sequence.",2025,End-Sem,10,3,Deadlock Avoidance & Detection,Q7
+How can circular wait be prevented? Explain resource ordering.,2025,End-Sem,5,3,Deadlock Basics & Prevention,Q8
+"Consider the reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 with 3 frames. Find the number of page faults using FIFO, LRU and Optimal page replacement.",2025,End-Sem,10,4,Virtual Memory & Page Replacement,Q9
+"Explain first fit, best fit and worst fit memory allocation strategies with an example.",2025,End-Sem,5,4,Memory Allocation & Paging,Q10
+"A disk has 200 cylinders (0-199). The head is at cylinder 53 and the request queue is 98, 183, 37, 122, 14, 124, 65, 67. Calculate the total head movement using FCFS, SSTF, SCAN and C-SCAN.",2025,End-Sem,10,5,Disk Scheduling,Q11
+"Explain the different directory structures: single-level, two-level, tree-structured and acyclic graph.",2025,End-Sem,5,5,File Systems,Q12

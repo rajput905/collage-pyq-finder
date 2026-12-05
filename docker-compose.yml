@@ -1,0 +1,49 @@
+# Runs the whole app with one command:
+#   docker compose up --build              -> http://localhost:3000
+# It uses MONGO_URI from server/.env (e.g. MongoDB Atlas).
+# No Atlas? Start a local MongoDB container too and point the server at it:
+#   set MONGO_URI=mongodb://mongo:27017 in server/.env, then
+#   docker compose --profile local-db up --build
+services:
+  server:
+    build: ./server
+    env_file: ./server/.env
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      ML_SERVICE_URL: http://ml-service:8000
+      CLIENT_ORIGIN: http://localhost:3000
+      SERVE_CLIENT: "false"
+    ports:
+      - "4000:4000"
+    depends_on:
+      - ml-service
+    restart: unless-stopped
+
+  ml-service:
+    build: ./ml-service
+    # Internal only: the browser never talks to it. Uncomment to call it from Postman.
+    # ports:
+    #   - "8000:8000"
+    volumes:
+      - ml-models:/app/models
+    restart: unless-stopped
+
+  client:
+    build: ./client
+    ports:
+      - "3000:80"
+    depends_on:
+      - server
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:7
+    profiles: ["local-db"]
+    volumes:
+      - mongo-data:/data/db
+    restart: unless-stopped
+
+volumes:
+  ml-models:
+  mongo-data:

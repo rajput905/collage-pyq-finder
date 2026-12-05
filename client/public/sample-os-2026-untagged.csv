@@ -1,0 +1,14 @@
+question_text,exam_year,exam_type,marks,unit,topic,question_no
+What is a microkernel? Give two advantages of it.,2026,Mid-Term 1,2,,,Q1
+Explain the difference between the long-term scheduler and the short-term scheduler.,2026,Mid-Term 1,2,1,,Q2
+"Calculate the average waiting time using SJF for the processes P1 = 6 ms, P2 = 8 ms, P3 = 7 ms and P4 = 3 ms.",2026,Mid-Term 1,6,,,Q3
+How can semaphores be used to make sure two processes never enter the critical section together?,2026,Mid-Term 1,6,2,,Q4
+Explain thread pools and the advantages of using threads over processes.,2026,Mid-Term 1,4,,,Q5
+Write the round robin schedule for four processes with a quantum of 4 ms and find the turnaround time.,2026,Mid-Term 1,6,,,Q6
+Apply Banker's algorithm to check if the system is safe for the given allocation and max tables.,2026,End-Sem,10,,,Q1
+"Find the page faults for the reference string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 using FIFO with 3 and 4 frames.",2026,End-Sem,10,,,Q2
+Explain the C-LOOK disk scheduling algorithm with an example.,2026,End-Sem,5,,,Q3
+Describe indexed allocation of files with a diagram.,2026,End-Sem,5,,,Q4
+What is external fragmentation and how does paging remove it?,2026,End-Sem,5,,,Q5
+Explain the hold and wait condition and how it can be prevented.,2026,End-Sem,5,3,,Q6
+Explain the access matrix model of protection.,2026,End-Sem,5,,,Q7

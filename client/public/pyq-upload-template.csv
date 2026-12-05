@@ -1,0 +1,4 @@
+question_text,exam_year,exam_type,marks,unit,topic,question_no
+"Explain the Round Robin scheduling algorithm with an example.",2025,End-Sem,10,2,CPU Scheduling,Q3
+"What is a deadlock? State the necessary conditions for it.",2025,Mid-Term 2,5,3,,Q1
+"Explain demand paging.",2025,Mid-Term 2,5,,,Q2
