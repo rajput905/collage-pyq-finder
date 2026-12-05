@@ -10,7 +10,7 @@
     "dev:client": "npm --prefix client run dev",
     "dev:ml": "node scripts/run-ml.js",
     "start": "npm --prefix server start",
-    "build": "npm --prefix client run build",
+    "build": "npm --prefix client install --include=dev && npm --prefix client run build",
     "seed": "npm --prefix server run seed",
     "seed:reset": "npm --prefix server run seed:reset",
     "test": "npm --prefix server test && node scripts/run-ml.js --test",
